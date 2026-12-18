@@ -1,0 +1,40 @@
+# Local handoff doc for Antigravity (never commit to public GitHub repo)
+ANTIGRAVITY_HANDOFF.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Secrets / Environment
+.env
+.env.*
+
+# EDA / PDK / Simulation Artifacts (Never commit proprietary PDK or netlists)
+*.db
+*.ddc
+*.sdf
+*.sldb
+*.fsdb
+*.vcd
+*.shm/
+*.log
+*.rpt
+*_syn.v
+INCA_libs/
+nWaveLog/
+novas.*
+spyglass-1/
+cov_work/
+alib-52/
+WORK/
+*.svf
+*.sdc
+*.pvl
+*.syn
+*.mr
+__pycache__/
+*.pyc
