@@ -12,7 +12,7 @@ A streaming 128×128 RGB-to-Sobel hardware accelerator (`edge_detection_engine`)
 ## Quick Links
 
 - **Public Final Report (PDF, 19 pages):** [`raw/reports/PDSD115_Group1_Final_Report_Public.pdf`](raw/reports/PDSD115_Group1_Final_Report_Public.pdf)
-- **Interactive Web Report (GitHub Pages v1):** [`docs/index.html`](docs/index.html) *(live Pages URL populated upon deployment)*
+- **Interactive Web Report (GitHub Pages v1):** [https://shinstars.github.io/pdsd115-edge-detection-engine/](https://shinstars.github.io/pdsd115-edge-detection-engine/)
 - **Mainline RTL (`v6.9_icg6` @ 1.05 ns):** [`raw/rtl/v6p9_icg6_mainline/edge_detection_engine.v`](raw/rtl/v6p9_icg6_mainline/edge_detection_engine.v)
 - **Pure-DFF Backup RTL (`v6.2_dff` @ 0.98 ns):** [`raw/rtl/v6p2_dff_backup/edge_detection_engine.v`](raw/rtl/v6p2_dff_backup/edge_detection_engine.v)
 - **Presentation Slides:** [Proposal Deck (6-min)](raw/slides/PDSD115_Proposal_6min_Deck.pdf) · [Progress Deck (11 Slides)](raw/slides/PDSD115_Progress_11Slides.pdf)
