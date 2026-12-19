@@ -3,7 +3,7 @@
 **Process:** TSMC 130 nm (`slow.db`) · **Clock:** `1.05 ns` (`0.00 MET`) · **AT Cost:** `27.46×` Better (`-96.36%`) · **MAX-SDF GLS:** `9/9 PASS` (`0` Warnings) · **License:** [MIT](LICENSE)
 
 > **NSYSU EE PDSD115-1 Final Project — Group 1 (`嗚嗚好累傻分摩`)**  
-> **Authors:** Jhen-Kai Lin (林楨凱, Team Leader), Ren-Ci Jiang (江仁麒), Hong-Sheng Li (李泓昇)
+> **Authors:** [Jhen-Kai Lin (林楨凱, Team Leader)](https://github.com/shinstars), [Ren-Ci Jiang (江仁麒)](https://github.com/RC-C-crazy), [Hong-Sheng Li (李泓昇)](https://github.com/kuromo0364)
 
 A streaming 128×128 RGB-to-Sobel hardware accelerator (`edge_detection_engine`) supporting selectable **3×3 Mean** (`mode=0`) and **3×3 Median** (`mode=1`) denoising. Across 6 architectural generations, we reduced the Area-Time (AT) Cost by **27.46× (-96.36%)** over the initial baseline while passing **100% MAX-SDF Gate-Level Simulation** with zero timing violations and **98.21% IMC code coverage**.
 
